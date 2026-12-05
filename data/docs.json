@@ -1,0 +1,8 @@
+[
+  {"id":"leave-policy","title":"Leave policy","category":"People","roles":["employee","hr","admin"],"text":"Full-time employees receive 18 days of annual leave each calendar year. Submit a leave request at least 3 working days in advance. Managers approve or decline requests. Sick leave is 8 days per year; notify your manager as soon as practical."},
+  {"id":"remote-work","title":"Remote work policy","category":"People","roles":["employee","hr","admin"],"text":"Employees may work remotely up to 3 days per week with manager agreement. Keep your calendar current and follow the same data-security rules at home as in the office."},
+  {"id":"expenses","title":"Expense policy","category":"Finance","roles":["employee","hr","admin"],"text":"Submit business expenses within 30 days with an itemized receipt. Expenses above $500 require manager approval before purchase. Personal expenses are not reimbursed."},
+  {"id":"people-ops","title":"People operations directory","category":"People","roles":["hr","admin"],"text":"People Ops handles benefits, payroll questions, and employment records. Contact people-ops@example.com for confidential employee matters."},
+  {"id":"compensation","title":"Compensation bands (restricted)","category":"Restricted · HR","roles":["hr","admin"],"text":"Compensation information is confidential. Access is limited to HR and administrators with a business need. Do not disclose individual compensation through the assistant."},
+  {"id":"it-security","title":"IT security basics","category":"IT","roles":["employee","hr","admin"],"text":"Use multi-factor authentication (MFA). Never share passwords or access tokens. Report suspicious messages to security@example.com. Company devices must use approved software."}
+]
