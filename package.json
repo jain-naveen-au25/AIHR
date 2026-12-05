@@ -1,0 +1,8 @@
+{
+  "name": "company-ai-eight-layers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A runnable internal assistant demo built around the company AI eight-layer guide.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
